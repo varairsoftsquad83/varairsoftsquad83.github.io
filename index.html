@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Var Airsoft Squad 83</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Saira+Condensed:wght@600;800&family=Saira:wght@400;600&family=Saira+Stencil+One&display=swap" rel="stylesheet">
+<link rel="icon" href="img/logo-s.webp">
+<style>
+:root{color-scheme:dark;--pin:#17261e;--pin2:#21362a;--sable:#efe4cc;--sable2:#e2d3b1;--rouge:#d4512a;--ink:#f3ecdc;--ink2:#c9c1ad;--dark:#1d1a14}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--pin);color:var(--ink);font:17px/1.6 Saira,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Saira Condensed",Saira,sans-serif;font-weight:800;line-height:1.05;margin:0 0 .4em}
+h2{font-size:clamp(32px,5vw,48px)}h3{font-size:24px;font-weight:600}
+a{color:inherit}
+.band{padding-block:clamp(44px,6vw,88px);padding-inline:max(5vw,16px)}
+.in{max-width:1240px;margin:0 auto}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:6px;font:600 17px Saira,sans-serif;text-decoration:none;border:2px solid var(--rouge);background:var(--rouge);color:#fff;cursor:pointer}
+.btn.alt{background:transparent;color:inherit;border-color:currentColor}
+.btn:focus-visible,a:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--rouge);outline-offset:3px}
+.sable{background:var(--sable);color:var(--dark)}
+.note{font-size:13px;opacity:.75}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:10;background:rgba(23,38,30,.94);backdrop-filter:blur(6px);border-bottom:1px solid #ffffff1a}
+nav .in{display:flex;align-items:center;gap:18px;min-height:64px;padding-inline:max(5vw,16px);max-width:none}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font:24px "Saira Stencil One",sans-serif;letter-spacing:.5px;white-space:nowrap}
+.logo img{width:auto;height:52px;flex:none}
+nav ul{display:flex;gap:4px;list-style:none;margin:0 0 0 auto;padding:0}
+nav ul a{display:block;white-space:nowrap;padding:10px 10px;text-decoration:none;font-weight:600;border-radius:6px}
+nav ul a:hover{background:#ffffff14}
+@media(min-width:1241px){nav ul .espace{display:none}}
+nav .btn{white-space:nowrap;min-height:42px;padding:0 16px}
+#mb{display:none;margin-left:auto;background:none;border:0;color:var(--ink);font-size:28px;width:48px;height:48px;cursor:pointer}
+@media(max-width:1240px){#mb{display:block}nav ul{display:none;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--pin);padding:8px 16px 16px;border-bottom:1px solid #ffffff1a}nav ul.open{display:flex}nav .btn.top{display:none}}
+</style>
+<nav><div class="in">
+  <a class="logo" href="#top" aria-label="Var Airsoft Squad 83, accueil"><img src="img/logo-s.webp" width="50" height="52" alt="">VAS 83</a>
+  <button id="mb" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
+  <ul id="menu">
+    <li><a href="#asso">L'association</a></li><li><a href="#parties">Nos parties</a></li><li><a href="#photos">Photos</a></li><li><a href="#debuter">Débuter</a></li>
+    <li><a href="#securite">Sécurité</a></li><li><a href="#adherer">Adhérer</a></li><li><a href="#faq">FAQ</a></li><li><a href="#contact">Contact</a></li>
+    <li><a class="espace" href="#contact">Espace membre</a></li>
+  </ul>
+  <a class="btn top espace" href="#contact">Espace membre</a>
+</div></nav>
+
+<style>
+#top{position:relative;min-height:min(88vh,760px);display:grid;align-items:end;overflow:hidden;background:#17261e}
+#top img.scene{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:52% 50%}
+#top::after{content:"";position:absolute;inset:0;background:linear-gradient(#17261e33,#17261e33 30%,#17261ef2)}
+#top .txt{z-index:1;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:20px 40px;align-items:end}
+#top .blason{width:clamp(200px,27vw,370px);height:auto;filter:drop-shadow(0 12px 28px #000b)}
+@media(max-width:760px){#top .txt{grid-template-columns:1fr;padding-top:28px}#top .blason{order:-1;width:min(56vw,230px)}}
+#top .txt{position:relative;padding:0 max(5vw,16px) clamp(40px,7vw,90px);max-width:1240px;width:100%;margin:0 auto}
+#top h1{font-size:clamp(44px,8.5vw,104px);color:#fff;text-shadow:0 3px 18px #0006;margin-bottom:.15em}
+#top p{font-size:clamp(17px,2vw,21px);max-width:620px;color:#f6efe0;text-shadow:0 2px 10px #000a;margin:0 0 24px}
+#top .row{display:flex;gap:12px;flex-wrap:wrap}
+#top .btn.alt{color:#fff;border-color:#fff;background:#0000002e}
+</style>
+<header id="top">
+<img class="scene" src="img/assaut.jpg" srcset="img/assaut-s.jpg 800w, img/assaut.jpg 1600w" sizes="100vw" alt="" fetchpriority="high">
+<div class="txt"><div>
+  <h1>Var Airsoft Squad 83</h1>
+  <p>Association d'airsoft de Bormes-les-Mimosas, dans le Var. Parties du dimanche, opérations scénarisées et esprit d'équipe, toujours dans le respect de la sécurité et du fair-play.</p>
+  <div class="row"><a class="btn" href="#debuter">Venir jouer</a><a class="btn alt" href="#adherer">Rejoindre l'association</a></div></div>
+  <img class="blason" src="img/logo.webp" width="900" height="929" alt="Blason Var Airsoft Squad 83 : tête de mort casquée, deux répliques croisées, couleurs provençales">
+</div>
+</header>
+
+<style>
+#asso .grid{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,5vw,72px);align-items:start}
+#asso dl{margin:0;align-self:center;display:grid;gap:22px}
+#asso dt{font:600 24px "Saira Condensed",sans-serif;color:var(--rouge)}
+#asso dd{margin:4px 0 0}
+#asso .lead{font-size:clamp(18px,2vw,21px)}
+#asso figure{margin:26px 0 0}#asso figure img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:cover;border-radius:10px}
+@media(max-width:760px){#asso .grid{grid-template-columns:1fr}}
+</style>
+<section id="asso" class="band sable"><div class="in grid">
+  <div><h2>Une équipe, un terrain, des valeurs</h2>
+    <p class="lead">Var Airsoft Squad 83 est une association loi 1901 qui réunit des passionnés d'airsoft à Bormes-les-Mimosas et dans tout le Var. Nous organisons des parties encadrées pour les joueurs confirmés comme pour les débutants, avec un objectif simple : passer de bonnes journées sur le terrain, en sécurité.</p>
+    <p>Le club vit grâce à ses bénévoles : préparation du terrain, arbitrage, scénarios, buvette et accueil des nouveaux. Chacun peut y trouver sa place.</p><figure><img src="img/equipe-5.jpg" srcset="img/equipe-5-s.jpg 800w, img/equipe-5.jpg 1600w" sizes="(max-width:760px) 92vw, 620px" loading="lazy" width="1600" height="1200" alt="Cinq joueurs de l'association en tenue, répliques en main, au bord d'un sous-bois"></figure></div>
+  <dl>
+    <div><dt>Fair-play</dt><dd>On annonce ses touches. L'airsoft repose sur l'honnêteté de chaque joueur, et l'arbitre a toujours le dernier mot.</dd></div>
+    <div><dt>Sécurité</dt><dd>Protections oculaires en permanence, passage au chrono et zone neutre. Aucune exception, pour personne.</dd></div>
+    <div><dt>Convivialité</dt><dd>Briefings, débriefings et pause à la buvette : on vient pour jouer, on revient pour l'ambiance.</dd></div>
+  </dl>
+</div></section>
+
+<style>
+#parties .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px;margin-top:28px}
+#parties article{background:var(--pin2);border-radius:10px;overflow:hidden;display:flex;flex-direction:column}
+#parties article img{display:block;width:100%;height:190px;object-fit:cover}
+#parties article div{padding:18px 20px 22px}
+#parties article p{margin:0;color:var(--ink2)}
+#parties .cta{margin-top:30px;display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+</style>
+<section id="parties" class="band"><div class="in">
+  <h2>Nos parties</h2>
+  <p style="max-width:700px">En forêt comme en bâtiments, chaque format a son rythme. Le calendrier, les places restantes et les inscriptions sont en ligne, et la participation aux frais (PAF) se règle directement en ligne.</p>
+  <div class="cards" id="cards"></div>
+  <div class="cta"><a class="btn espace-agenda" href="#contact">Voir le calendrier et s'inscrire</a><span class="note">Les joueurs extérieurs sont les bienvenus sur les parties ouvertes.</span></div>
+</div></section>
+
+<style>
+#photos{background:#0f1a13}
+#photos .mur{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:12px;margin-top:26px}
+#photos button{grid-column:span 4;padding:0;border:0;background:var(--pin2);border-radius:10px;overflow:hidden;cursor:zoom-in;height:clamp(220px,26vw,330px)}
+#photos .mur button:nth-child(1),#photos .mur button:nth-child(5){grid-column:span 5}
+#photos .mur button:nth-child(3){grid-column:span 3;grid-row:span 2;height:auto}
+#photos button:focus-visible{outline:3px solid var(--rouge);outline-offset:3px}
+#photos button img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .3s}
+#photos button:hover img{transform:scale(1.03)}
+#vue{border:0;padding:0;background:#0b120e;color:var(--ink);width:100vw;height:100dvh;max-width:none;max-height:none}
+#vue[open]{display:grid;grid-template-rows:minmax(0,1fr) auto}
+#vue img{width:100%;height:100%;object-fit:contain}
+#vue div{display:flex;align-items:center;gap:10px;padding:10px 16px}
+#vue p{margin:0 auto 0 0}
+#vue button{min-width:48px;min-height:48px;border-radius:6px;border:1px solid #ffffff55;background:none;color:inherit;font:600 17px Saira,sans-serif;padding:0 14px;cursor:pointer}
+@media(max-width:760px){#photos .mur button{grid-column:span 6;height:44vw}#photos .mur button:nth-child(1),#photos .mur button:nth-child(5){grid-column:span 12;height:56vw}#photos .mur button:nth-child(3){grid-column:span 6}}
+</style>
+<section id="photos" class="band"><div class="in">
+  <h2>La squad en images</h2>
+  <div class="mur" id="mur"></div>
+</div></section>
+<dialog id="vue" aria-label="Photo agrandie"><img id="vimg" alt=""><div><p id="vleg"></p><button id="vprec" aria-label="Photo précédente">←</button><button id="vsuiv" aria-label="Photo suivante">→</button><button id="vferm">Fermer</button></div></dialog>
+
+<style>
+#debuter .steps{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0;margin:34px 0 10px;counter-reset:s}
+#debuter .steps li{list-style:none;position:relative;padding:58px 14px 0 0;border-top:4px solid var(--dark)}
+#debuter .steps li::before{counter-increment:s;content:counter(s);position:absolute;top:-24px;left:0;width:44px;height:44px;border-radius:50%;background:var(--rouge);color:#fff;font:800 22px/44px "Saira Condensed",sans-serif;text-align:center}
+#debuter .steps b{display:block;font:600 21px "Saira Condensed",sans-serif;margin-bottom:4px}
+#debuter .steps{padding:0}
+#debuter .kit{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px 34px;margin-top:34px;padding:22px 24px;background:var(--sable2);border-radius:10px}
+#debuter .kit h3{grid-column:1/-1;margin:0}
+#debuter .kit p{margin:0}
+@media(max-width:860px){#debuter .steps{grid-template-columns:1fr}#debuter .steps li{border-top:0;border-left:4px solid var(--dark);padding:4px 0 26px 40px;margin-left:20px}#debuter .steps li::before{left:-24px;top:-6px}}
+</style>
+<section id="debuter" class="band sable"><div class="in">
+  <h2>Votre première partie</h2>
+  <p style="max-width:700px">Jamais joué ? Le parcours est simple. Venez avec l'envie d'apprendre, l'équipe s'occupe de vous expliquer le reste.</p>
+  <ol class="steps">
+    <li><b>Inscrivez-vous</b>Choisissez une partie ouverte, inscrivez-vous en ligne et réglez la PAF. Vous recevez un lien personnel avec les infos et le scénario.</li>
+    <li><b>Équipez-vous</b>Protections oculaires homologuées, tenue couvrante et chaussures montantes. Une réplique si vous en avez une.</li>
+    <li><b>Passez au chrono</b>À l'arrivée, chaque réplique est mesurée avant le jeu pour vérifier qu'elle respecte les limites du terrain.</li>
+    <li><b>Écoutez le briefing</b>Règles de sécurité, zones du terrain, scénario et camps : tout est expliqué avant de commencer.</li>
+    <li><b>Jouez</b>Encadré par les arbitres et les membres, avec des pauses entre les manches. Débriefing à la fin.</li>
+  </ol>
+  <div class="kit"><h3>À apporter</h3>
+    <p><b>Obligatoire :</b> protections oculaires homologuées (masque intégral conseillé), pièce d'identité, tenue couvrante.</p>
+    <p><b>Conseillé :</b> gants, protection pour le bas du visage, eau, repas, vêtements de rechange.</p>
+    <p><b>Pas de réplique ?</b> Contactez-nous avant de venir pour connaître les possibilités de prêt.</p>
+  </div>
+</div></section>
+
+<style>
+#securite .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:start}
+#securite ul{list-style:none;margin:0;padding:0;display:grid;gap:16px}
+#securite li{padding-left:34px;position:relative}
+#securite li::before{content:"";position:absolute;left:0;top:7px;width:18px;height:18px;border-radius:3px;background:var(--rouge);transform:rotate(45deg) scale(.75)}
+#securite li b{display:block;font:600 20px "Saira Condensed",sans-serif}
+#securite .halte{background:var(--rouge);color:#fff;border-radius:10px;padding:26px 28px}
+#securite .halte h3{font-size:30px;margin-bottom:.2em}
+#securite .halte p{margin:.4em 0 0}
+@media(max-width:760px){#securite .grid{grid-template-columns:1fr}}
+</style>
+<section id="securite" class="band"><div class="in">
+  <h2>La sécurité avant tout</h2>
+  <div class="grid">
+    <ul>
+      <li><b>Protections oculaires en permanence</b>Elles doivent être homologuées et se portent du début à la fin du jeu. On ne les retire qu'en zone neutre.</li>
+      <li><b>Chrono obligatoire</b>Toute réplique est contrôlée avant de jouer, et à nouveau après toute modification. Les limites de puissance et les distances d'engagement par catégorie figurent dans notre règlement intérieur.</li>
+      <li><b>Zone neutre</b>Répliques déchargées, sécurité engagée, aucun tir. C'est là qu'on se repose, qu'on mange et qu'on règle son matériel.</li>
+      <li><b>Mineurs</b>Leur accueil suit des conditions particulières : autorisation parentale, encadrement et puissance des répliques limitée par la loi. Contactez-nous avant de venir.</li>
+      <li><b>Transport des répliques</b>Dans une housse ou un sac fermé, séparées de leur batterie ou de leur gaz, jamais visibles sur la voie publique.</li>
+    </ul>
+    <div class="halte"><h3>« Halte au feu ! »</h3><p>Dès qu'on entend cet appel ou la corne des arbitres : arrêt immédiat de tout tir et de tout mouvement, quel que soit le jeu en cours.</p><p>Blessure, personne étrangère au jeu ou danger : on prévient tout de suite un arbitre.</p></div>
+  </div>
+</div></section>
+
+<style>
+#adherer .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(24px,5vw,64px);align-items:center}
+#adherer .why{display:grid;gap:12px;margin:18px 0 26px;padding:0;list-style:none}
+#adherer .why li{padding:12px 16px;background:var(--sable2);border-radius:8px}
+#adherer .card{background:var(--pin);color:var(--ink);border-radius:12px;padding:28px}
+#adherer .card ol{margin:10px 0 22px;padding-left:22px}
+#adherer .card li{margin-bottom:8px}
+@media(max-width:760px){#adherer .grid{grid-template-columns:1fr}}
+</style>
+<section id="adherer" class="band sable"><div class="in grid">
+  <div><h2>Rejoindre la squad</h2>
+    <p>En devenant membre, vous participez à la vie du club et profitez de tous ses avantages.</p>
+    <ul class="why"><li>Accès à toutes les parties réservées aux membres</li><li>Votre espace membre : inscriptions, paiements, documents, carte de votre camp</li><li>Assurance et licence selon les formules proposées</li><li>Participation aux décisions de l'association en assemblée générale</li></ul></div>
+  <div class="card"><h3>Adhérer en ligne en 3 étapes</h3>
+    <ol><li>Remplissez le bulletin d'adhésion en ligne (règlement intérieur, droit à l'image)</li><li>Réglez votre cotisation en ligne, selon votre catégorie (adulte, mineur, famille…)</li><li>Le bureau valide votre adhésion et vous recevez l'accès à votre espace membre</li></ol>
+    <a class="btn espace-adherer" href="#contact">Remplir le bulletin d'adhésion</a>
+    <p class="note" style="margin-top:12px">Les tarifs de la saison sont indiqués dans le bulletin.</p></div>
+</div></section>
+
+<style>
+#faq .in{max-width:900px}
+#faq details{border-bottom:1px solid #ffffff26}
+#faq summary{cursor:pointer;list-style:none;padding:18px 40px 18px 0;font:600 21px "Saira Condensed",sans-serif;position:relative;min-height:44px}
+#faq summary::-webkit-details-marker{display:none}
+#faq summary::after{content:"+";position:absolute;right:6px;top:12px;font-size:30px;color:var(--rouge)}
+#faq details[open] summary::after{content:"−"}
+#faq details p{margin:0 0 20px;color:var(--ink2)}
+</style>
+<section id="faq" class="band"><div class="in">
+  <h2>Questions fréquentes</h2>
+  <div id="faqs"></div>
+</div></section>
+
+<style>
+#banniere{display:block;width:100%;aspect-ratio:2/1;max-height:620px;object-fit:cover;object-position:50% 70%}
+</style>
+<img id="banniere" src="img/banniere.jpg" srcset="img/banniere-s.jpg 800w, img/banniere.jpg 1600w" sizes="100vw" loading="lazy" alt="Bannière camouflage avec le blason Var Airsoft Squad 83 et le logo Le Fou d'la Gâchette, achat, vente et réparation d'airsoft">
+
+<style>
+#contact .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:clamp(24px,5vw,64px)}
+#contact form{display:grid;gap:14px}
+#contact label{display:grid;gap:6px;font-weight:600}
+#contact input,#contact textarea,#contact select{font:16px Saira,sans-serif;padding:12px 14px;border-radius:6px;border:1px solid #b9a780;background:#fff;color:var(--dark);min-height:48px}
+#contact .coord{display:grid;gap:14px;font-size:18px}
+#contact .coord b{display:block;font:600 14px Saira,sans-serif;opacity:.7}
+#contact #ok{display:none;padding:14px 16px;background:var(--pin);color:var(--ink);border-radius:8px}
+@media(max-width:760px){#contact .grid{grid-template-columns:1fr}}
+</style>
+<section id="contact" class="band sable"><div class="in grid">
+  <div><h2>Nous contacter</h2>
+    <div class="coord" id="coord"></div>
+    <p style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap"><a class="btn" href="https://www.facebook.com/VarAirsoftSquad" rel="noopener">Suivez-nous sur Facebook</a><a class="btn" href="https://www.instagram.com/varairsoftsquad83" rel="noopener">Instagram</a><a class="btn alt espace" href="#contact">Espace membre</a><a class="btn alt" href="app/AirsoftManager.apk">Application Android</a></p></div>
+  <form id="f">
+    <label for="nom">Nom et prénom<input id="nom" name="nom" required autocomplete="name"></label>
+    <label for="mail">E-mail<input id="mail" name="mail" type="email" required autocomplete="email"></label>
+    <label for="sujet">Sujet<select id="sujet" name="sujet"><option>Première partie / invité</option><option>Adhésion</option><option>Prêt de matériel</option><option>Partenariat / presse</option><option>Autre question</option></select></label>
+    <label for="msg">Message<textarea id="msg" name="msg" rows="5" required></textarea></label>
+    <button class="btn" type="submit">Préparer l'e-mail</button>
+    <div id="ok" role="status"></div>
+  </form>
+</div></section>
+
+<style>
+footer{background:#0f1a13;color:var(--ink2);padding:34px max(5vw,16px);font-size:15px}
+footer .in{display:flex;flex-wrap:wrap;gap:18px 40px;justify-content:space-between;align-items:center}
+footer a{color:var(--ink);text-decoration:none;margin-right:16px}
+</style>
+<footer><div class="in">
+  <div style="display:flex;gap:14px;align-items:center"><img src="img/logo-s.webp" width="58" height="60" style="flex:none" alt=""><div><b style="color:var(--ink);font:20px 'Saira Stencil One',sans-serif">VAS 83</b><br>Var Airsoft Squad 83, association loi 1901, Bormes-les-Mimosas (83)</div></div>
+  <div id="soc"></div>
+  <div>© <span id="an"></span> Var Airsoft Squad 83</div>
+</div></footer>
+
+<script>
+{
+  /* Réglages du site : à adapter. ESPACE = adresse Internet d'Airsoft Manager (ex. https://airsoft.mondomaine.fr) */
+  const SITE = {
+    espace: 'https://component-dose-flower-researchers.trycloudflare.com',
+    email: 'varairsoftsquad83@gmail.com',
+    tel: '06 19 21 86 20',
+    lieu: 'Bormes-les-Mimosas (83), adresse du terrain communiquée aux inscrits',
+    reseaux: [['Facebook', 'https://www.facebook.com/VarAirsoftSquad'], ['Instagram', 'https://www.instagram.com/varairsoftsquad83']]
+  };
+  const PARTIES = [
+    ['Parties du dimanche', 'Format ouvert et convivial, plusieurs manches courtes avec respawn. Idéal pour débuter.', 'groupe-foret', '60% 35%'],
+    ['Opérations scénarisées', 'Journées complètes avec scénario, objectifs, rôles et camps. Pour vivre une vraie histoire.', 'demineur', '50% 55%'],
+    ['CQB', 'Engagements rapprochés et rythme soutenu, avec des règles adaptées aux courtes distances.', 'assaut', '60% 50%'],
+    ['Journées découverte', "Portes ouvertes pour essayer l'airsoft encadré par les membres, avant de se lancer.", 'equipe-4', '50% 27%']
+  ];
+  const FAQ = [
+    ["Faut-il avoir sa propre réplique ?", "Non pour une première découverte : contactez-nous avant de venir pour connaître les possibilités de prêt. Les protections oculaires restent indispensables."],
+    ["À partir de quel âge peut-on jouer ?", "Les mineurs sont accueillis sous conditions (autorisation parentale, encadrement, puissance des répliques limitée par la loi). Écrivez-nous pour connaître nos modalités."],
+    ["Quelle tenue porter ?", "Des vêtements longs et couvrants, des chaussures montantes adaptées au terrain et des gants. Une tenue camouflée n'est pas obligatoire."],
+    ["Comment payer ma participation ?", "La participation aux frais et la cotisation se règlent en ligne lors de l'inscription. Le lien de paiement peut aussi vous être envoyé par SMS."],
+    ["Puis-je venir avec mon équipe ?", "Oui, les équipes sont les bienvenues sur les parties ouvertes aux extérieurs. Indiquez le nom de votre team à l'inscription pour jouer ensemble."],
+    ["Comment transporter ma réplique ?", "Dans une housse ou un sac fermé, déchargée et séparée de sa batterie ou de son gaz, dans le coffre. Ne la sortez jamais sur la voie publique."]
+  ];
+  /* Galerie : [fichier dans img/, légende, cadrage]. Ajouter une ligne pour ajouter une photo. */
+  const PHOTOS = [
+    ['assaut', 'Progression en bâtiment', '50% 45%'],
+    ['groupe-foret', 'Regroupement en forêt', '45% 40%'],
+    ['equipe-4', "Quatre membres de l'équipe", '50% 50%'],
+    ['equipe-5', 'Prêts à jouer, au bord du sous-bois', '50% 45%'],
+    ['demineur', 'Accessoire de scénario : charge factice et minuteur (photo Makileon Design)', '60% 50%']
+  ];
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  document.getElementById('cards').innerHTML = PARTIES.map(([t, d, img, pos]) => `<article><img src="img/${img}-s.jpg" style="object-position:${pos}" loading="lazy" alt=""><div><h3>${esc(t)}</h3><p>${esc(d)}</p></div></article>`).join('');
+  document.getElementById('mur').innerHTML = PHOTOS.map(([f, l, p], i) => `<button data-i="${i}" aria-label="Agrandir : ${esc(l)}"><img src="img/${f}.jpg" srcset="img/${f}-s.jpg 800w, img/${f}.jpg 1600w" sizes="(max-width:760px) 92vw, 800px" style="object-position:${p}" loading="lazy" alt="${esc(l)}"></button>`).join('');
+  const vue = document.getElementById('vue'); let vi = 0;
+  const voir = i => { vi = (i + PHOTOS.length) % PHOTOS.length; const [f, l] = PHOTOS[vi]; document.getElementById('vimg').src = `img/${f}.jpg`; document.getElementById('vimg').alt = l; document.getElementById('vleg').textContent = l; if (!vue.open) vue.showModal(); };
+  document.getElementById('mur').addEventListener('click', e => { const b = e.target.closest('button'); if (b) voir(+b.dataset.i); });
+  document.getElementById('vprec').addEventListener('click', () => voir(vi - 1));
+  document.getElementById('vsuiv').addEventListener('click', () => voir(vi + 1));
+  document.getElementById('vferm').addEventListener('click', () => vue.close());
+  vue.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') voir(vi - 1); if (e.key === 'ArrowRight') voir(vi + 1); });
+  document.getElementById('faqs').innerHTML = FAQ.map(([q, r]) => `<details><summary>${esc(q)}</summary><p>${esc(r)}</p></details>`).join('');
+  document.getElementById('coord').innerHTML = `<div><b>E-mail</b><a href="mailto:${esc(SITE.email)}">${esc(SITE.email)}</a></div><div><b>Téléphone</b><a href="tel:${esc(SITE.tel.replace(/\s/g, ''))}">${esc(SITE.tel)}</a></div><div><b>Terrain</b>${esc(SITE.lieu)}</div>`;
+  const soc = SITE.reseaux.filter(r => r[1]);
+  document.getElementById('soc').innerHTML = soc.length ? soc.map(([n, u]) => `<a href="${esc(u)}" rel="noopener">${esc(n)}</a>`).join('') : '<a href="#contact">Contact</a><a href="#securite">Règles de sécurité</a>';
+  document.getElementById('an').textContent = new Date().getFullYear();
+  /* liens vers Airsoft Manager : l'adresse du serveur est publiée automatiquement dans serveur.json par le PC de l'association */
+  const lier = url => {
+    if (!url) return;
+    const b = url.replace(/\/$/, '');
+    document.querySelectorAll('.espace').forEach(a => { a.href = b + '/#m/fiche'; });
+    document.querySelectorAll('.espace-adherer').forEach(a => { a.href = b + '/#/adherer'; });
+    document.querySelectorAll('.espace-agenda').forEach(a => { a.href = b + '/'; });
+  };
+  lier(SITE.espace);
+  fetch('serveur.json?t=' + Date.now(), { cache: 'no-store' }).then(r => r.ok ? r.json() : null).then(j => { if (j && /^https?:\/\//.test(j.url || '')) lier(j.url); }).catch(() => { });
+  const mb = document.getElementById('mb'), menu = document.getElementById('menu');
+  mb.addEventListener('click', () => { const o = menu.classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
+  menu.addEventListener('click', e => { if (e.target.tagName === 'A') { menu.classList.remove('open'); mb.setAttribute('aria-expanded', false); } });
+  document.getElementById('f').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = id => document.getElementById(id).value.trim();
+    const corps = `${v('msg')}\n\n${v('nom')} (${v('mail')})`;
+    const url = `mailto:${SITE.email}?subject=${encodeURIComponent('[Site] ' + v('sujet'))}&body=${encodeURIComponent(corps)}`;
+    const ok = document.getElementById('ok');
+    ok.style.display = 'block';
+    ok.innerHTML = `Votre message est prêt. <a href="${esc(url)}">Ouvrir dans votre messagerie</a>, ou écrivez directement à <b>${esc(SITE.email)}</b>.`;
+    try { location.href = url; } catch (x) { }
+  });
+}
+</script>
+</body>
+</html>
